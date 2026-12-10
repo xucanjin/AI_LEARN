@@ -9,6 +9,15 @@ spring:
       port: 6379
       database: 0
 
+logging:
+    level:
+      root: INFO                          # 全局级别
+      org.xu.ailearn: DEBUG              # 你自己的包开 DEBUG
+      org.springframework: WARN          # Spring 框架降噪
+      io.lettuce: WARN                   # Redis 客户端降噪
+    pattern:
+      console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+
 
 
 
